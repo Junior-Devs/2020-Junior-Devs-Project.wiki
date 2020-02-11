@@ -1,7 +1,7 @@
 ## Instructions:
 
 Here is the link to our Figma project: https://www.figma.com/file/g09N7BPg0QPBAKsr789UPo/Design-playground?node-id=0%3A1
-Everyone with the link can edit, so please be careful and don't delete other people's work. If you're worried that your work might be deleted by accident, make sure to start your own private project and back up your work by copy/pasting your frames.
+Everyone with the link can view only for now. If you want to start collaborating please send an invite request at juniordevsteam@gmail.com and we will add give you edit permissions.
 
 On our Figma project, we have created two basic frame templates, one for desktop and one for mobile. 
 

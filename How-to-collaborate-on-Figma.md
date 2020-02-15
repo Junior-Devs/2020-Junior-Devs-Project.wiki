@@ -2,12 +2,12 @@
 
 Here is the link to our Figma project: https://www.figma.com/file/g09N7BPg0QPBAKsr789UPo/Design-playground?node-id=0%3A1
 
-Everyone with the link can view only for now. If you want to start collaborating please send an invite request at juniordevsteam@gmail.com and we will add give you edit permissions.
-
-Once you have edit permissions, be very careful not to delete other people's work by accident. You can backup your own work by copy-pasting your frames to your own separate project on Figma.
-
 On our Figma project, we have created two basic frame templates, one for desktop and one for mobile. 
 
-To get started, just copy and paste these frames anywhere on the project's workspace and rename it: use your name followed by the page you're designing: Home page, Login, etc.
+Everyone with the link can view only for now. Unfortunately Figma only allows for 2 people to be able to edit on a project on their free tier, so please, copy the frames and work on your own project and then share your design on the Telegram group when you are done. Sorry for this inconvenience! Hopefully we will be able to upgrade in the future.
+
+To get started, just copy and paste these frames anywhere on your own project's workspace and rename it: use your name followed by the page you're designing: Home page, Login, etc.
 
 Figma autosaves so you don't have to worry about losing your work.
+
+Once you're happy with your progress, please share it on the Telegram group!

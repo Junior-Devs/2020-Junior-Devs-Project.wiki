@@ -4,7 +4,7 @@ Here is the link to our Figma project: https://www.figma.com/file/g09N7BPg0QPBAK
 
 On our Figma project, we have created two basic frame templates, one for desktop and one for mobile. 
 
-Everyone with the link can view only for now. Unfortunately Figma only allows for 2 people to be able to edit on a project on their free tier, so please, copy the frames and work on your own project and then share your design on the Telegram group when you are done. Sorry for this inconvenience! Hopefully we will be able to upgrade in the future.
+Everyone with the link can view only for now. Unfortunately Figma only allows for 2 people to be able to edit on a project on their free tier, so please, copy the frames and work on your own project (you will need to create an account with Figma if your don't already have one) and then share your design on the Telegram group when you are done. Sorry for this inconvenience! Hopefully we will be able to upgrade in the future.
 
 To get started, just copy and paste these frames anywhere on your own project's workspace and rename it: use your name followed by the page you're designing: Home page, Login, etc.
 

@@ -24,11 +24,13 @@ A login button can be clicked at the top left corner
 
 A user can login with a username and password
 
-A user can switch to registration from this page (Confirm Details required ??)
+A user can switch to registration from this page: email, name and password. 
 
 A user has an option to recover a lost password
 
-Use OAuth Signups ??
+Use OAuth Signups ?? 
+
+Will need all forms to be GDPR compliant.
 
 
 
@@ -76,7 +78,7 @@ The last slide a user was on is displayed with previous and next buttons
 
 A button to go back to home page
 
-?? Save Progress Button ??
+Save Progress Button: if user exits a course without completing it, they can do it through a "save and exit " button. IF the user exits via back button or just leaving the page, show alert that they will lose current progress.
 
 
 

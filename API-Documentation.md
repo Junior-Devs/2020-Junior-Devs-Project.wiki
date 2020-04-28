@@ -1,0 +1,87 @@
+# API Documentation
+
+### General
+
+- PostgreSQL is used as DBMS.
+- All endpoints must return true JSON Objects.
+- All returned JSON Objects must include a "result" key with a value of "200" for successful data retrieval and "400" if unsuccessful. This is explicitly for data retrieval from the database.
+
+
+
+### Database
+
+
+
+### Endpoints
+
+```/ep/user/``` - returns {username, bio_desc, country_code, avatar, joined} from **Table: fact_users**
+
+```/ep/course/``` - returns {name, description} from **Table: dim_courses**
+
+```/ep/user_courses/``` - returns {course_id, user_progress, sections_complete, quiz_score} from **Table: dim_user_courses**
+
+
+
+
+
+### Table Schema
+
+#### Table: fact_users
+
+Table containing information about every user.
+
+**username** : _varchar[]_ - Username selected by user (Unique).
+
+**bio_desc**: _varchar[] - A short bio description of user.
+
+**country_code**: _varchar[]_ - Country code for country where user resides.
+
+**avatar**: _varchar[]_ - Link to user avatar picture.
+
+**admin**: _boolean_ - Boolean value to indicate if user is an administrator.
+
+**joined**: _timestamp_ - Timestamp value indicating when the user signed up.
+
+
+
+#### Table: dim_user_courses
+
+Table containing information about the courses that users are participants of.
+
+**userid**: _numeric_ - id from **Table: fact_users** relating user to courses.
+
+**courseid**: _numeric_ - id from **Table: dim_courses** relating course details to user.
+
+**user_progress**: _float_ - indicating user progress in **course_id** course.
+
+**sections_complete**: _varchar[]_ - a list of sections completed by the user.
+
+**quiz_score**: varchar[] - a list of the highest scores a user obtained for quizzes (comma separated).
+
+
+
+#### Table: dim_courses
+
+Table containing information about each individual course.
+
+**name**: _varchar[]_ - Text name of course.
+
+**description**: _varchar[]_ - Description of the course.
+
+
+
+#### Table: dim_country
+
+Table containing text values of countries users reside in.
+
+**country_code**: _numeric_ - 2 digit code as used in **Table: country_code**.
+
+**short_desc**: _varchar_ - Abbreviated country name.
+
+**long_desc**: _varchar[]_ - Full Country name.
+
+
+
+#### Tables: fact_cred
+
+Table containing credentials of user.

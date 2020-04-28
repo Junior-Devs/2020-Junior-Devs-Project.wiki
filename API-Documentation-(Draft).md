@@ -82,6 +82,14 @@ Table containing text values of countries users reside in.
 
 
 
-#### Tables: fact_cred
+#### Table: user_cred
 
 Table containing credentials of user.
+
+**username**:_varchar[]_ - Login Username.
+
+**password**:_varchar[] - hashed user password.
+
+**locked**: _boolean_ - Indicating if the user account is locked and needs recovery.
+
+**attempts: _numeric_ - Consecutive failed login attempts.

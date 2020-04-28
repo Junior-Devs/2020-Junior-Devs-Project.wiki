@@ -92,4 +92,4 @@ Table containing credentials of user.
 
 **locked**: _boolean_ - Indicating if the user account is locked and needs recovery.
 
-**attempts: _numeric_ - Consecutive failed login attempts.
+**attempts**: _numeric_ - Consecutive failed login attempts.

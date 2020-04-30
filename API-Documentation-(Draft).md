@@ -1,18 +1,33 @@
 # API Documentation
 
-### General
+## General
 
 - PostgreSQL is used as DBMS.
-- All endpoints must return true JSON Objects.
-- All returned JSON Objects must include a "result" key with a value of "200" for successful data retrieval and "400" if unsuccessful. This is explicitly for data retrieval from the database.
+- All endpoints will return true JSON Objects.
+- All returned JSON Objects will include a ```"result"``` key with a value of ```200``` for successful data retrieval and ```400``` if unsuccessful.
+
+## Endpoints
+
+#### add_content
+
+To add course content:
+
+```/ep/add_content/```
+
+Takes arguments:
+
+```?course='value'&module='value'&card='value'&content='value'&media='value'```
+
+All arguments are required.
+
+Returns:
+
+```{"result" : 200}``` if successful
+
+```{"result" : 400}``` if not successful
 
 
-
-### Database
-
-
-
-### Endpoints
+#### Other
 
 ```/ep/user/``` - returns {username, bio, country, avatar, joined} from **Table: fact_users**
 
@@ -24,7 +39,7 @@
 
 
 
-### Table Schema
+## Table Schema
 
 #### Table: fact_users
 

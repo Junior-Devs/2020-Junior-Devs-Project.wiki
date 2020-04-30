@@ -14,7 +14,7 @@
 
 ### Endpoints
 
-```/ep/user/``` - returns {username, bio_desc, country_code, avatar, joined} from **Table: fact_users**
+```/ep/user/``` - returns {username, bio, country, avatar, joined} from **Table: fact_users**
 
 ```/ep/course/``` - returns {name, description} from **Table: dim_courses**
 

@@ -44,9 +44,29 @@ Returns:
 
 ```{"result" : 400}``` if not successful
 
-#### Other
+#### get_userdata
 
-```/ep/user/``` - returns {username, bio, country, avatar, joined} from **Table: fact_users**
+To retrieve user data:
+
+```/ep/get_userdata/```
+
+Takes arguments:
+
+```?username='value'&country='value'```
+
+```country``` should either be ```long``` or ```short``` to indicate which format should be returned.
+
+All arguments are required.
+
+Returns:
+
+```{"result" : 200, bio: "A text bio of the user, country: "Great Britain" or "GB", avatar: "https://link.to/avatar/image" , admin: "True", joined: "YY-MM-DD" }``` if successful
+
+```admin``` will not be present if the user is not an admin.
+
+```{"result" : 400}``` if not successful
+
+#### Other
 
 ```/ep/course/``` - returns {name, description} from **Table: dim_courses**
 

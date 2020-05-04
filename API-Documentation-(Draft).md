@@ -54,20 +54,39 @@ Takes arguments:
 
 ```?username='value'&country='value'```
 
-```country``` should either be ```long``` or ```short``` to indicate which format should be returned.
+```country``` should either be ```long``` or ```short``` to indicate which format should be returned. If ```country is omitted, ```short``` will be the default.
 
-All arguments are required.
+Username argument is required.
 
 Returns:
 
-```{"result" : 200, bio: "A text bio of the user, country: "Great Britain" or "GB", avatar: "https://link.to/avatar/image" , admin: "True", joined: "YY-MM-DD" }``` if successful
+```{"result" : 200, bio: "A text bio of the user", country: "Great Britain" or "GB", avatar: "https://link.to/avatar/image" , admin: "True", joined: "YY-MM-DD" }``` if successful
 
 ```admin``` will not be present if the user is not an admin.
 
 ```{"result" : 400}``` if not successful
 
+
+#### get_usercourses
+
+To retrieve user course data:
+
+```/ep/get_usercourses/```
+
+Takes arguments:
+
+```?username='value'```
+
+All arguments are required.
+
+Returns:
+
+```{"result" : 200, "_course_id" : {coursename: "A Text Name of the course", progress: "20", mod_cards_complete: "00:00, 00:00, 00:00" , quizscores: "80, 95, 100"}, "_course_id" : {coursename: "A Text Name of the course", progress: "80", mod_cards_complete: "00:00, 00:00" , quizscores: "85, 75"} } ``` if successful
+
+```{"result" : 400}``` if not successful
+
+
+
 #### Other
 
 ```/ep/course/``` - returns {name, description} from **Table: dim_courses**
-
-```/ep/user_courses/``` - returns {course_id, user_progress, sections_complete, quiz_score} from **Table: dim_user_courses**

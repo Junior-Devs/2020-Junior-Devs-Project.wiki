@@ -7,15 +7,15 @@ For this reason, if you are working eon backend tickets and you need to test you
 
 3. If the SQL has executed without errors, you need to create a ```.env``` text file in the root directory of your repository. In the file you need to put **your** database credentials:
 
-- ```DB_HOST='Value'```
+    - ```DB_HOST='Value'```
 
-- ```DB_NAME='Value'```
+    - ```DB_NAME='Value'```
 
-- ```DB_USER='Value'```
+    - ```DB_USER='Value'```
 
-- ```DB_PASS='Value'```
+    - ```DB_PASS='Value'```
 
-Please add the ```.env``` file to ```.gitignore```, otherwise you will expose your database credentials.
+    Please add the ```.env``` file to ```.gitignore```, otherwise you will expose your database credentials.
 
 4. After these steps, you can use [Knex.js](http://knexjs.org) to connect to your database exactly as you would connect to the production database (ie. you can pull the code exactly as it is). Your database will be an exact copy of the production database, without the user details. 
 
